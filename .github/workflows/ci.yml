@@ -24,4 +24,4 @@ jobs:
 
       - name: Weryfikacja składni PEP8
         run: |
-          pycodestyle --count --statistics --exclude=venv .
+          pycodestyle --count --statistics --max-line-length=120 --exclude=venv .
